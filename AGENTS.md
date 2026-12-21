@@ -11,7 +11,7 @@ This file provides guidance to agents when working with code in this repository.
 | Directory | Contents |
 |-----------|----------|
 | `pli/` | 35 PL/I source programs (`.pli`) |
-| `plinc/` | 4 PL/I include files (`.inc`) — equivalent of COBOL copybooks |
+| `plinc/` | 6 PL/I include files (`.inc`) — equivalent of COBOL copybooks: `SSMAP`, `LGPOLICY`, `LGCMARER`, `LGCMAREA`, `DCLPOLIC`, `DCLENDOW` |
 | `jcl/` | JCL for DB2 DDL, CSD definitions, bind |
 | `application-conf/` | zAppBuild build configuration properties |
 
@@ -102,4 +102,4 @@ Menu (LGTESTP1-4 / LGTESTC1)
 
 ## Scanned Database
 
-Program metadata is stored in `.bobz/local-settings.json` (`databaseLocation` field). Use `execute_sql_query` for cross-program analysis (call chains, SQL table access, dependencies).
+Program metadata is stored in `.bobz/local-settings.json` (`databaseLocation` field) once the workspace has been scanned with `scan_program`. The `.bobz/` directory does not exist until a scan is run. After a scan, use `execute_sql_query` for cross-program analysis (call chains, SQL table access, dependencies).
